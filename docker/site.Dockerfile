@@ -19,7 +19,7 @@
 # Pin to a nginx-sha-<commit> tag for reproducible builds.
 ARG NGINX_IMAGE=ghcr.io/nickmous/astro-k8s-deployment-kit:nginx-latest
 
-FROM node:24-trixie-slim AS build
+FROM node:26-trixie-slim AS build
 WORKDIR /app
 
 # Which workspace in sites/ to build, and in which locale.
