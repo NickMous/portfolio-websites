@@ -18,12 +18,12 @@ namespace: nickmous-api-production
 # Trailing dash is required: kustomize concatenates literally.
 namePrefix: nickmous-api-
 resources:
-  - github.com/NickMous/symfony-k8s-deployment-kit//base?ref=v0.3.3
+  - github.com/NickMous/symfony-k8s-deployment-kit//base?ref=v0.4.0
   - ingress.yaml
   - certificate.yaml
   - middlewares.yaml
 components:
-  - github.com/NickMous/symfony-k8s-deployment-kit//components/postgres?ref=v0.3.3
+  - github.com/NickMous/symfony-k8s-deployment-kit//components/postgres?ref=v0.4.0
 # Traefik's CRDs are unknown to kustomize's built-in name references. Without
 # this, namePrefix renames the Service while the IngressRoute keeps pointing
 # at `app`, and the route 404s with everything looking correct.
@@ -49,7 +49,7 @@ images:
     newTag: api-20261221-1804-api-v1.0.1 # {"$imagepolicy": "flux-system:nickmous-api:tag"}
   - name: app-nginx-image
     newName: ghcr.io/nickmous/symfony-k8s-deployment-kit
-    newTag: nginx-latest
+    newTag: nginx-sha-c14dce3a67b128144ddeb80b10fa86355ffa6200
 labels:
   - pairs:
       app.kubernetes.io/part-of: nickmous
