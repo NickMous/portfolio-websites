@@ -4,12 +4,12 @@ namespace: nickmous-production
 # Trailing dash is required: kustomize concatenates literally.
 namePrefix: nickmous-nl-
 resources:
-  - github.com/NickMous/astro-k8s-deployment-kit//base?ref=v1.2.0
+  - github.com/NickMous/astro-k8s-deployment-kit//base?ref=v1.2.2
   - ingress.yaml
   - certificate.yaml
   - middlewares.yaml
 components:
-  - github.com/NickMous/astro-k8s-deployment-kit//components/pdb?ref=v1.2.0
+  - github.com/NickMous/astro-k8s-deployment-kit//components/pdb?ref=v1.2.2
 # Traefik's CRDs are unknown to kustomize's built-in name references. Without
 # this, namePrefix renames the Service while the IngressRoute keeps pointing
 # at `app`, and the route 404s with everything looking correct.

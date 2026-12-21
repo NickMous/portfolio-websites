@@ -18,12 +18,12 @@ namespace: nickmous-api-production
 # Trailing dash is required: kustomize concatenates literally.
 namePrefix: nickmous-api-
 resources:
-  - github.com/NickMous/symfony-k8s-deployment-kit//base?ref=v0.1.6
+  - github.com/NickMous/symfony-k8s-deployment-kit//base?ref=v0.3.3
   - ingress.yaml
   - certificate.yaml
   - middlewares.yaml
 components:
-  - github.com/NickMous/symfony-k8s-deployment-kit//components/postgres?ref=v0.1.6
+  - github.com/NickMous/symfony-k8s-deployment-kit//components/postgres?ref=v0.3.3
 # Traefik's CRDs are unknown to kustomize's built-in name references. Without
 # this, namePrefix renames the Service while the IngressRoute keeps pointing
 # at `app`, and the route 404s with everything looking correct.
