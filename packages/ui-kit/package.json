@@ -28,8 +28,8 @@
     "happy-dom": "^21.0.4"
   },
   "dependencies": {
-    "@fontsource/big-shoulders-display": "^5.3.0",
-    "@fontsource/libre-franklin": "^5.3.0",
+    "@fontsource/big-shoulders-display": "^6.0.0",
+    "@fontsource/libre-franklin": "^6.0.0",
     "@nickmous/astro-i18n": "^0.1.0",
     "@resvg/resvg-js": "^2.6.2",
     "opentype.js": "^2.0.0",
